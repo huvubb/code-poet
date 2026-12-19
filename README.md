@@ -4,7 +4,7 @@
 
 code-poet 是一个轻量的开发辅助工具，帮助你把代码注释、提交说明和标题写得更自然、更优雅，同时也方便和 Codex、Claude Code、GitHub Action 等工作流结合使用。
 
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Cross%20Tooling-lightgrey.svg)]()
 
 > 适合：希望代码表达更清晰、提交信息更优雅、项目文档更有气质的开发者。
@@ -110,7 +110,7 @@ cp CLAUDE.md ~/.claude/CLAUDE.md
 
 ## 许可证
 
-MIT License
+AGPL-3.0-only — 详见 [LICENSE](LICENSE)。
 
 ## 说明
 
